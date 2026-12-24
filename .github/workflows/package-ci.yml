@@ -150,8 +150,8 @@ jobs:
         #fi
 
     - name: Setup ccache
-      uses: hendrikmuhs/ccache-action@v1.2
-      # uses: robotpy/ccache-action@fork
+      # uses: hendrikmuhs/ccache-action@v1.2
+      uses: robotpy/ccache-action@fork
       with:
           key: ${{ matrix.os }}-${{ matrix.python_version }}
           variant: ${{ steps.ccache.outputs.variant }}
